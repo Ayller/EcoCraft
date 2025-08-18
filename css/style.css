@@ -127,6 +127,8 @@
     cursor: pointer;
     transition: background 0.3s ease;
     font-family: 'Poppins', sans-serif;
+    text-decoration: none;
+  color: inherit;
   }
   
   .btn-primary:hover,
@@ -722,4 +724,5 @@ flex-direction: column;
 .contact-form {
 grid-template-columns: 1fr;
 }
+
 }
