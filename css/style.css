@@ -232,36 +232,23 @@
   }
 
   /* Newsletter */
-  .newsletter {
+.newsletter {
     background: var(--green);
     color: var(--beige);
     padding: 2rem;
     text-align: center;
     border-radius: 12px;
-    margin-top: 3rem;
-    margin-bottom: 1rem;
-  }
-  
-  .newsletter h2 {
+    margin: 3rem auto 1rem auto; /* centraliza verticalmente */
+    width: 90%; /* garante que fique dentro do container */
+    max-width: 1200px; /* igual container */
+}
+
+.newsletter h2 {
     margin-bottom: 1rem;
     font-family: 'Poppins', sans-serif;
-  }
-  
-  .newsletter-form {
-    display: flex;
-    justify-content: center;
-    gap: 1rem;
-    flex-wrap: wrap;
-  }
-  
-  .newsletter-form input[type="email"] {
-    padding: 0.8rem 1rem;
-    font-size: 1rem;
-    border: none;
-    border-radius: 6px;
-    min-width: 250px;
-  }
-  .btnnewsletter {
+}
+
+.btnnewsletter {
     background: var(--amber);
     color: var(--green);
     border: none;
@@ -271,13 +258,13 @@
     cursor: pointer;
     transition: background 0.3s ease;
     font-family: 'Poppins', sans-serif;
-  }
-  
-  .btnnewsletter:hover,
-  .btnnewsletter:focus {
+}
+
+.btnnewsletter:hover,
+.btnnewsletter:focus {
     background: var(--amber);
-    color: white;
-  }
+    color: var(--green); /* igual ao primeiro */
+}
 
   /* Footer */
   .footer {
@@ -722,3 +709,4 @@ flex-direction: column;
 grid-template-columns: 1fr;
 }
 }
+
