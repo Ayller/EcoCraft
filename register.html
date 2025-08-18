@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Cadastro - EcoCraft</title>
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans&family=Poppins:wght@600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="container header-container">
+        <div class="logo">EcoCraft</div>
+        <nav class="nav">
+          <ul class="nav-list">
+            <li><a href="index.html">Home</a></li>
+            <li class="dropdown"><a href="catalog.html">Produtos</a></li>
+            <li><a href="about.html">Quem somos</a></li>
+            <li><a href="contact.html">Contato</a></li>
+          </ul>
+        </nav>
+        <div class="header-icons">
+          <a href="search.html" aria-label="Busca" class="icon search-icon">🔍</a>
+          <a href="orders.html" aria-label="Carrinho" class="icon cart-icon">🛒</a>
+        </div>
+      </div>
+  </header>
+
+  <main class="register-main">
+    <form class="register-form">
+      <h1>Cadastro</h1>
+      <label for="name">Nome</label>
+      <input type="text" id="name" name="name" required />
+      <label for="email">Email</label>
+      <input type="email" id="email" name="email" required />
+      <label for="password">Senha</label>
+      <input type="password" id="password" name="password" required />
+      <label for="confirm-password">Confirmar senha</label>
+      <input type="password" id="confirm-password" name="confirm-password" required />
+      <label class="terms">
+        <input type="checkbox" name="terms" required />
+        Aceito os termos
+      </label>
+      <button type="submit" class="btn-primary">Cadastrar</button>
+    </form>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-container">
+        <p>© 2025 EcoCraft - Papelaria Sustentável. Todos os direitos reservados.</p>
+      </div>
+  </footer>
+</body>
+</html>

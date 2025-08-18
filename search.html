@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Busca - EcoCraft</title>
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans&family=Poppins:wght@600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="container header-container">
+        <div class="logo">EcoCraft</div>
+        <nav class="nav">
+          <ul class="nav-list">
+            <li><a href="index.html">Home</a></li>
+            <li class="dropdown">
+              <a href="catalog.html">Produtos</a>
+            </li>
+            <li><a href="about.html">Quem somos</a></li>
+            <li><a href="contact.html">Contato</a></li>
+          </ul>
+        </nav>
+        <div class="header-icons">
+          <a href="search.html" aria-label="Busca" class="icon search-icon">🔍</a>
+          <a href="orders.html" aria-label="Carrinho" class="icon cart-icon">🛒</a>
+        </div>
+      </div>
+  </header>
+
+  <main class="container search-main">
+    <form class="search-form" action="#" method="GET">
+      <input type="search" name="q" placeholder="Buscar produtos..." required />
+      <button type="submit" class="btn-primary">Buscar</button>
+    </form>
+
+    <section class="search-results">
+      <h2>Resultados da busca</h2>
+      <div class="products-grid">
+        <!-- Se houver resultados: -->
+        <article class="product-card">
+          <img src="assets/img/produto-caderno-artesanal.jpg" alt="Produto 1" />
+          <h3>Produto 1</h3>
+          <p>R$ 29,90</p>
+          <button class="btn-secondary">Adicionar</button>
+        </article>
+        <!-- Se não houver resultados, mostrar -->
+        <!-- <p>Nenhum produto encontrado.</p> -->
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-container">
+        <p>© 2025 EcoCraft - Papelaria Sustentável. Todos os direitos reservados.</p>
+      </div>
+  </footer>
+</body>
+</html>

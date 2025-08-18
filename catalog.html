@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Catálogo - EcoCraft</title>
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans&family=Poppins:wght@600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="container header-container">
+      <div class="logo">EcoCraft</div>
+      <nav class="nav">
+        <ul class="nav-list">
+          <li><a href="index.html">Home</a></li>
+          <li class="dropdown">
+            <a href="catalog.html">Produtos</a>
+          
+          </li>
+          <li><a href="about.html">Quem somos</a></li>
+          <li><a href="contact.html">Contato</a></li>
+        </ul>
+      </nav>
+      <div class="header-icons">
+        <a href="search.html" aria-label="Busca" class="icon search-icon">🔍</a>
+        <a href="orders.html" aria-label="Carrinho" class="icon cart-icon">🛒</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container catalog-main">
+    <aside class="filters">
+      <h2>Filtros</h2>
+      <form>
+        <label><input type="checkbox" name="categoria" value="cadernos" /> Cadernos</label><br />
+        <label><input type="checkbox" name="categoria" value="canetas" /> Canetas</label><br />
+        <label><input type="checkbox" name="categoria" value="planners" /> Caderneta</label><br />
+        <label><input type="checkbox" name="categoria" value="estojos" /> Estojos</label><br />
+        <label><input type="checkbox" name="categoria" value="mochilas" /> Mochilas</label>
+      </form>
+    </aside>
+
+    <section class="products-grid">
+      <article class="product-card"
+               data-id="1"
+               data-nome="Caderno Artesanal"
+               data-preco="29.90"
+               data-imagem="assets/img/produto-caderno-artesanal.jpg"
+               data-categoria="cadernos">
+        <img src="assets/img/produto-caderno-artesanal.jpg" alt="Caderno Artesanal" />
+        <h3>Caderno Artesanal</h3>
+        <p>R$ 29,90</p>
+        <button class="btn-secondary add-to-cart">Adicionar</button>
+      </article>
+
+      <article class="product-card"
+               data-id="2"
+               data-nome="Bolsa Ecológica"
+               data-preco="15.00"
+               data-imagem="assets/img/produto-bolsa-ecologica.jpg"
+               data-categoria="mochilas">
+        <img src="assets/img/produto-bolsa-ecologica.jpg" alt="Bolsa Ecológica" />
+        <h3>Bolsa Ecológica</h3>
+        <p>R$ 15,00</p>
+        <button class="btn-secondary add-to-cart">Adicionar</button>
+      </article>
+
+      <article class="product-card"
+               data-id="3"
+               data-nome="Kit Canetas Ecológicas"
+               data-preco="12.00"
+               data-imagem="assets/img/produto-kit-canetas.jpg"
+               data-categoria="canetas">
+        <img src="assets/img/produto-kit-canetas.jpg" alt="Kit Canetas" />
+        <h3>Kit Canetas Ecológicas</h3>
+        <p>R$ 12,00</p>
+        <button class="btn-secondary add-to-cart">Adicionar</button>
+      </article>
+
+      <article class="product-card"
+               data-id="4"
+               data-nome="Planner 2025"
+               data-preco="49.90"
+               data-imagem="assets/img/produto-planner-2025.jpg"
+               data-categoria="planners">
+        <img src="assets/img/produto-planner-2025.jpg" alt="Planner 2025" />
+        <h3>Planner 2025</h3>
+        <p>R$ 49,90</p>
+        <button class="btn-secondary add-to-cart">Adicionar</button>
+      </article>
+
+      <article class="product-card"
+               data-id="5"
+               data-nome="Estojo Reciclado"
+               data-preco="10.00"
+               data-imagem="assets/img/estojo-ecologico.jpg"
+               data-categoria="estojos">
+        <img src="assets/img/estojo-ecologico.jpg" alt="Estojo Reciclado" />
+        <h3>Estojo Ecológico</h3>
+        <p>R$ 10,00</p>
+        <button class="btn-secondary add-to-cart">Adicionar</button>
+      </article>
+
+      <article class="product-card"
+               data-id="6"
+               data-nome="Bloco de nota"
+               data-preco="5.70"
+               data-imagem="assets/img/categoria-blocos-reciclados.jpg"
+               data-categoria="planners">
+        <img src="assets/img/categoria-blocos-reciclados.jpg" alt="Blocos Reciclado" />
+        <h3>Bloco de nota</h3>
+        <p>R$ 5,70</p>
+        <button class="btn-secondary add-to-cart">Adicionar</button>
+      </article>
+
+      <article class="product-card"
+               data-id="7"
+               data-nome="Caderno"
+               data-preco="24.30"
+               data-imagem="assets/img/categoria-cadernos.jpg"
+               data-categoria="cadernos">
+        <img src="assets/img/categoria-cadernos.jpg" alt="Caderno" />
+        <h3>Caderno</h3>
+        <p>R$ 24,30</p>
+        <button class="btn-secondary add-to-cart">Adicionar</button>
+      </article>
+
+      <article class="product-card"
+               data-id="8"
+               data-nome="Canetas"
+               data-preco="12.90"
+               data-imagem="assets/img/categoria-canetas.jpg"
+               data-categoria="canetas">
+        <img src="assets/img/categoria-canetas.jpg" alt="Caneta" />
+        <h3>Caneta</h3>
+        <p>R$ 12,90</p>
+        <button class="btn-secondary add-to-cart">Adicionar</button>
+      </article>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-container">
+      <p>© 2025 EcoCraft - Papelaria Sustentável. Todos os direitos reservados.</p>
+    </div>
+  </footer>
+
+  <script src="js/carrinho.js"></script>
+  <script src="js/filtro.js"></script> <!-- JS de filtro -->
+</body>
+</html>

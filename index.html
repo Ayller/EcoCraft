@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>EcoCraft - Papelaria Ecológica</title>
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans&family=Poppins:wght@600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="container header-container">
+      <div class="logo">EcoCraft</div>
+      <nav class="nav">
+        <ul class="nav-list">
+          <li><a href="index.html">Home</a></li>
+          <li class="dropdown">
+            <a href="catalog.html">Produtos</a>
+
+          </li>
+          <li><a href="about.html">Quem somos</a></li>
+          <li><a href="contact.html">Contato</a></li>
+        </ul>
+      </nav>
+      <div class="header-icons">
+        <a href="search.html" aria-label="Busca" class="icon search-icon">🔍</a>
+        <a href="orders.html" aria-label="Carrinho" class="icon cart-icon">🛒</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-content">
+        <div class="hero-text">
+          <h1>Bem-vindo à EcoCraft</h1>
+          <p>Papelaria ecológica para o seu dia a dia.</p>
+          <a href="catalog.html" class="btn-primary">Conheça nossos produtos</a>
+        </div>
+        <div class="hero-image">
+          <img src="assets/img/hero.jpg" alt="Imagem hero EcoCraft" />
+        </div>
+      </div>
+    </section>
+
+
+
+    <section class="featured-products container">
+      <h2>Produtos em destaque</h2>
+      <div class="products-grid">
+
+        <article class="product-card" 
+                 data-id="1" 
+                 data-nome="Caderno Artesanal" 
+                 data-preco="29.90" 
+                 data-imagem="assets/img/produto-caderno-artesanal.jpg">
+          <img src="assets/img/produto-caderno-artesanal.jpg" alt="Caderno Artesanal" />
+          <h3>Caderno Artesanal</h3>
+          <p>R$ 29,90</p>
+          <button class="btn-secondary add-to-cart">Adicionar</button>
+        </article>
+
+        <article class="product-card" 
+                 data-id="3" 
+                 data-nome="Kit Canetas Coloridas" 
+                 data-preco="15.00" 
+                 data-imagem="assets/img/produto-kit-canetas.jpg">
+          <img src="assets/img/produto-kit-canetas.jpg" alt="Kit Canetas Coloridas" />
+          <h3>Kit Canetas Coloridas</h3>
+          <p>R$ 15,00</p>
+          <button class="btn-secondary add-to-cart">Adicionar</button>
+        </article>
+
+        <article class="product-card" 
+                 data-id="4" 
+                 data-nome="Planner 2025" 
+                 data-preco="49.90" 
+                 data-imagem="assets/img/produto-planner-2025.jpg">
+          <img src="assets/img/produto-planner-2025.jpg" alt="Planner 2025" />
+          <h3>Planner 2025</h3>
+          <p>R$ 49,90</p>
+          <button class="btn-secondary add-to-cart">Adicionar</button>
+        </article>
+
+        <article class="product-card" 
+                 data-id="2" 
+                 data-nome="Bolsa Ecológica" 
+                 data-preco="22.50" 
+                 data-imagem="assets/img/produto-bolsa-ecologica.jpg">
+          <img src="assets/img/produto-bolsa-ecologica.jpg" alt="Bolsa Ecológica" />
+          <h3>Bolsa Ecológica</h3>
+          <p>R$ 22,50</p>
+          <button class="btn-secondary add-to-cart">Adicionar</button>
+        </article>
+
+      </div>
+    </section>
+
+    <section class="newsletter container">
+      <h2>Cadastre-se no EcoCraft</h2>
+      <form class="newsletter-form" action="register.html" method="POST">
+        <button type="submit" class="btn-primary">Cadastrar</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-container">
+      <p>© 2025 EcoCraft - Papelaria Sustentável. Todos os direitos reservados.</p>
+    </div>
+  </footer>
+
+  <script src="js/carrinho.js"></script>
+</body>
+</html>
