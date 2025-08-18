@@ -127,8 +127,6 @@
     cursor: pointer;
     transition: background 0.3s ease;
     font-family: 'Poppins', sans-serif;
-    text-decoration: none;
-  color: inherit;
   }
   
   .btn-primary:hover,
@@ -274,6 +272,8 @@
     background: var(--amber);
     color: var(--green);
     transition: background 0.3s ease;
+    text-decoration: none;
+    color: inherit;
   }
   
   .newsletter-form button:hover,
@@ -726,3 +726,4 @@ grid-template-columns: 1fr;
 }
 
 }
+
