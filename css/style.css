@@ -279,7 +279,6 @@
     color: white;
   }
 
-  
   /* Footer */
   .footer {
     background: var(--green);
@@ -722,7 +721,4 @@ flex-direction: column;
 .contact-form {
 grid-template-columns: 1fr;
 }
-
 }
-
-
